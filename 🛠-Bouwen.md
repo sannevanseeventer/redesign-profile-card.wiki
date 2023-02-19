@@ -1,4 +1,20 @@
-Bij het bouwen ben ik begonnen met een navigatie. Dit vond ik eigenlijk al best ingewikkeld, omdat ik mobile first ben gaan bouwen. Dit was even schakelen. Daarna heb ik mij gefocust op het maken van de illustratie van de homepage. Hier heeft uiteindelijk erg veel tijd in gezeten. Ik heb voor de homepage eerst een afbeelding gebruikt, zodat ik verder kon met het bouwen. 
+
+<h3> Bouwfase 1 </h3>
+Bij het bouwen in deze fase heb ik de bestanden van mijn oude visitekaartje gekopieerd naar verschillende mapjes.Ik heb nieuwe mappen aangemaakt en hier structuur in toegepast. Ik heb de style.css opnieuw gelinkt, omdat deze nu in een andere map zat in vergelijking met de vorige versie. Vervolgens heb ik mijn HTML code in 3 delen opgesplitst. Het overzetten van mijn oude visitekaartje was nog best een uitdaging, omdat deze eerst niet werkte door het JS deel. Dit is uiteindelijk opgelost.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <h3>HTML</h3>
 Ik heb geprobeerd gestructureerd te werken met een nette structuur in de code door middel van comments. In dit volgende voorbeeld zie je de html code voor de team slider en zie je hoe ik met gebruik van comments de structuur overzichtelijk probeer te houden. 
