@@ -15,8 +15,11 @@ Hierna heb ik een breakdown schets gemaakt, met ideeën hoe ik dit in html en cs
 
 ![visi-11](https://user-images.githubusercontent.com/112857444/219940325-92e84f3a-4e77-43f2-9d9c-4f8237dc88b2.jpg)
 
-
+<br>
+<br>
 Als laatste heb ik uitgelicht met de kleur blauw welke informatie en op welke plek ik de informatie gebruik uit de database. Ik heb dit vrij beperkt gehouden: 
+<br>
+<br>
 
 ![visi-12](https://user-images.githubusercontent.com/112857444/219940373-9ddd253d-5d3d-4b83-9f80-89297c98f04a.png)
 
