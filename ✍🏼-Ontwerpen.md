@@ -1,65 +1,22 @@
-Toen ik de briefing van SPATwater had gekregen, had ik gelijk een leuk idee in mijn hoofd die ik meteen ben gaan schetsen. Ik ben begonnen met het schetsen van de homepage. Hier wilde ik heel graag een parallax in verwerken als de gebruiker scrollt. De website wordt een one page waar je scrollend doorheen kan navigeren. Ik heb verschillende schetsen gemaakt voor mobile en desktop, breakdownschetsen, een userflow en digitale schetsen. 
+Voor mijn nieuwe visitekaartje ben ik opnieuw gaan schetsen. Ik wilde niet heel veel aan mijn kaartje veranderen, omdat ik het concept nog steeds wel leuk vond. Ik heb nieuwe kennis qua design gekregen en dit heb ik proberen toe te passen in het nieuwe visitekaartje. 
 
 <h3> Schetsen </h3>
-Mijn eerste idee was een mooie illustratie van water met bergen, en als de gebruiker scrollt zakt de tekst naar beneden, schuiven de bergen in het water uit het scherm en zakt de tekst in de bodem. In de volgende schets zie je dit idee:
+In deze schetsen heb ik mijn foto aangepast en de tekst in de foto gedaan, dit zie je ook vaak bij zulke apps. De waarschuwingspagina is ongeveer hetzelfde gebleven, op de kleuren die ik heb aangepast na:
 <br>
 <br>
 
-![SPATwater-8](https://user-images.githubusercontent.com/112857444/214817096-3c5b8916-cbea-4e3f-8126-dfc3cee76103.jpg)
-
-<br>
-Als feedback op deze schets kreeg ik dat het een heel leuk idee was, maar dat er meer stad, dorpjes, boerderij in voor moesten komen, omdat dat voornamelijk ook is waar SPATwater zich op richt. 
-<br>
-<br>
-Ik ben toen uiteindelijk bij de volgende schets uitgekomen: 
-<br>
-<br>
-
-![SPATwater-2](https://user-images.githubusercontent.com/112857444/214818018-805f7d43-c983-4f55-a28d-b9d7b2b60352.jpg)
-
-Over deze illustratie waren de mannen erg enthousiast en daarom ben ik deze verder gaan uitwerken op meerdere formaten schermen. 
-
-![SPATwater-4](https://user-images.githubusercontent.com/112857444/214818694-f50a76a7-750c-45e6-9c2a-aaf5bd2f867b.jpg)
+![visitekaartje-10](https://user-images.githubusercontent.com/112857444/219940227-0ba2cd85-dcf0-497d-8e89-45e79d99c98e.jpg)
 
 <br>
 <br>
-
-<h3> Breakdownschets </h3>
+Hierna heb ik een breakdown schets gemaakt, met ideeën hoe ik dit in html en css ongeveer zou kunnen maken. Die schets zie je hieronder:
 <br>
 <br>
 
-![SPATwater-3](https://user-images.githubusercontent.com/112857444/214818745-b795d598-d44c-46e7-aa06-cbe0eff61380.jpg)
+![visi-11](https://user-images.githubusercontent.com/112857444/219940325-92e84f3a-4e77-43f2-9d9c-4f8237dc88b2.jpg)
 
 
-![SPATwater-5](https://user-images.githubusercontent.com/112857444/214818792-f67e2b4a-d9da-401f-8293-d7eed90ef77c.jpg)
+Als laatste heb ik uitgelicht met de kleur blauw welke informatie en op welke plek ik de informatie gebruik uit de database. Ik heb dit vrij beperkt gehouden: 
 
-Hierna ben ik de meerdere schermen gaan schetsen: 
-<br>
-<br>
-
-![SPATwater-7](https://user-images.githubusercontent.com/112857444/214826200-c211ea27-e6cc-4d20-bf11-8b6e5c433e82.jpg)
-
-<h3> Userflow </h3>
-In deze Userflow schets wordt duidelijk waar je op kan klikken en hoe je de website kan doorlopen met de belangrijkste interacties:
-<br>
-<br>
-
-![SPATwater-6](https://user-images.githubusercontent.com/112857444/214827244-3fc44031-cdc3-46f6-9f8a-d74bf438a65b.png)
-
-<h3> Illustratie digitaal</h3>
-
-<h4> Mobiel </h4>
-<br>
-
-![backgipad](https://user-images.githubusercontent.com/112857444/214845866-34352919-deb5-4cfd-aaba-84b57d838ed5.png)
-
-<br>
-<br>
-
-<h4> Desktop </h4>
-<br>
-
-![boggerscreen](https://user-images.githubusercontent.com/112857444/214846049-0f9c7859-8f48-4e3b-86be-fbdbdbf0d888.png)
-
-
+![visi-12](https://user-images.githubusercontent.com/112857444/219940373-9ddd253d-5d3d-4b83-9f80-89297c98f04a.png)
 
