@@ -1,6 +1,5 @@
 <h3>Opdracht</h3>
-Voor deze sprint is het de bedoeling dat je binnen 3 weken een site oplevert voor een van de opdrachtgevers waar de opleiding een connectie mee heeft. Ik heb gevraagd aan mijn squad leader of ik mocht werken aan een opdracht voor een eigen opdrachtgever en dit is goedgekeurd. Ik maakte mij in het begin wel een beetje zorgen of dit een slimme keuze was, maar uiteindelijk ben ik blij met de keuze.
-<br>
-<br>
-SPATwater wilt een overzichtelijke site waarin duidelijk wordt wat zij doen en wie zij zijn. Omdat de mannen van SPATwater worden gezien als speels en creatief willen zij dit ook graag verwerkt zien in het ontwerp. Het is belangrijk dat de twee onderwerpen waar zij zich op richten naar voren komen: Klimaatadaptatie en Waterkwaliteit. Graag willen zij ook een
-projectpagina, om gemaakte oplossingen te kunnen laten zien.
+In deze opdracht is het de bedoeling om een eerder gemaakt visitekaartje uit week 1 opnieuw te ontwerpen en bouwen. Ik heb deze opdracht voor het eerst met Node gewerkt en het visitekaartje met een REST API en JSON herontworpen, gebouwd en gepubliceerd via een hosting systeem.
+
+<h3>Analysefase 1</h3>
+In deze fase heb ik mijn oude visitekaartje die ik gemaakt heb in week 1 van de opleiding overgezet naar Node. Ik ben begonnen met het installeren van Node. Hierbij heb ik voor het eerst stappen als cntrl ` & npm install uitgevoerd in een terminal.
