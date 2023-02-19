@@ -1,0 +1,3 @@
+Het integreren van het project heb ik gaande weg bijgehouden door bij veranderingen steeds te pushen naar Github. Dit vergeet ik af en toe als ik erg geconcentreerd bezig ben. Uiteindelijk heb ik in de instellingen de branch veranderd naar main en heeft de website nu een live URL. Deze URL staat op de homepage van deze repository. Maar zal ik hier onderaan ook linken. De website werkt en ik ben best trots op het eindresultaat, ondanks dat ik  met bepaalde dingen nog niet tevreden ben. Het project is afgelopen na 3 weken, maar ik zal nog zeker verder werken zodat de website bijna perfect is. 
+
+🌐 Klik [hier](https://sannevanseeventer.github.io/the-startup-responsive-interactieve-website/) om de website te bekijken. 
